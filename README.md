@@ -1,3 +1,4 @@
+<img src="./assets/banner.svg" alt="Ignacio Chuchuy · Full Stack & Mobile Developer" width="100%" />
 <div align="center">
 
 ## Sobre mí
